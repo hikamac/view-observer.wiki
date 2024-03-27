@@ -31,9 +31,9 @@ git clone https://github.com/hikamac/view-observer.git
 
 Install either Visual Studio Code or IntelliJ IDEA. Don't forget to install the Flutter and Dart plugins.
 
-Visual Studio Code:
+* Visual Studio Code:
 Open the Extensions view, search for Flutter, and install it. The Dart plugin will be automatically installed as well.  
-IntelliJ IDEA:
+* IntelliJ IDEA:
 Open IntelliJ IDEA, go to Settings or Preferences > Plugins, find the Marketplace, search for Flutter, and install it. This should also automatically install the Dart plugin.
 
 5. **Fetching Dependencies**

@@ -77,7 +77,7 @@ This step is crucial for integrating your environment variables into the applica
 
 * Developing New Features: Start by creating a new branch before beginning your work.
 * Running Tests: Ensure that related tests pass every time you make changes.
-* Code Reviews: Create a pull request and request a review from your team members.
+* Code Reviews: Create a pull request and request a review from other contributors.
 
 ## References
 
